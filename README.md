@@ -282,7 +282,6 @@ Choose a backend (1, 2): 1
 * Modelo: **gemini-2.5-flash**
 * Backend: **Google AI**
 
----
 
 ## 📂 Estrutura Gerada
 
@@ -386,5 +385,28 @@ Com esse setup você já consegue:
 ✔ Rodar localmente com interface web
 
 ---
+
+🧪 TESTES
+✅ Teste básico
+
+Abra no navegador:
+
+http://localhost:10000
+✅ Teste da rota do agente
+
+Se você criou /ask:
+
+http://localhost:10000/ask?q=O que é IA?
+✅ Testar no Swagger (muito útil)
+
+FastAPI já gera interface automática:
+
+http://localhost:10000/docs
+
+PASSO 5 — Deploy no Render
+Acesse: https://render.com
+Clique em New → Web Service
+Conecte seu GitHub
+Selecione seu repositório
 
 💡 Dica: Esse é o primeiro passo para construir sistemas mais avançados com IA e automação.
