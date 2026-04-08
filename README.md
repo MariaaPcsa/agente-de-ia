@@ -10,7 +10,7 @@ Este projeto faz parte da minha evolução na área de tecnologia, com foco em *
 
 ---
 
-## 🎯 Objetivos do Projeto
+## 🎯 Objetivos do Projeto.
 
 * Desenvolver um agente de IA funcional
 * Integrar ferramentas externas (ex: busca na web)
