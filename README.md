@@ -391,17 +391,17 @@ Com esse setup você já consegue:
 
 Abra no navegador:
 
-http://localhost:10000
+http://localhost:80000
 ✅ Teste da rota do agente
 
 Se você criou /ask:
 
-http://localhost:10000/ask?q=O que é IA?
+
 ✅ Testar no Swagger (muito útil)
 
 FastAPI já gera interface automática:
 
-http://localhost:10000/docs
+http://localhost:80000/docs
 
 PASSO 5 — Deploy no Render
 Acesse: https://render.com
