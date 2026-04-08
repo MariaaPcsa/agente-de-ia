@@ -21,11 +21,13 @@ jobs:
         run: |
           pip install google-adk
           pip install google-generativeai
+          pip install python-dotenv
 
       - name: Criar .env dinamicamente
         run: |
           echo "GOOGLE_API_KEY=${{ secrets.GOOGLE_API_KEY }}" > .env
+          echo "GOOGLE_GENAI_USE_VERTEXAI=0" >> .env
 
-      - name: Rodar agente
+      - name: Testar agente
         run: |
-          adk web
+          python -c "from agent01.agent import root_agent; print('Agent OK')"
