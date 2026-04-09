@@ -248,7 +248,7 @@ pip install google-adk
 ## 🔐 3. Criar API Key (Gemini)
 
 1. Acesse:
-   https://aistudio.google.com/
+  https://aistudio.google.com/
 
 2. Gere sua chave de API
 
