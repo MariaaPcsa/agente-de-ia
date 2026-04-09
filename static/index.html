@@ -83,5 +83,16 @@ from google.adk.tools.google_search_tool import google_search
   </div>
 </section>
 
+<script>
+async function perguntar() {
+  const q = document.getElementById("pergunta").value;
+
+  const res = await fetch(`http://localhost:8000/ask?q=${q}`);
+  const data = await res.json();
+
+  alert(data.response);
+}
+</script>
+
 </body>
 </html>

@@ -261,7 +261,7 @@ pip install google-adk
 Execute no terminal:
 
 ```bash
-adk create agent01
+adk create agentDeOquestracao
 ```
 
 ### Durante a criação:
@@ -391,8 +391,6 @@ Com esse setup você já consegue:
 
 Abra no navegador:
 
-http://localhost:80000
-✅ Teste da rota do agente
 
 Se você criou /ask:
 
